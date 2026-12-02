@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">Screenshot placeholder: Android companion</title><desc id="desc">Reserved for an actual android companion capture. This image is a labeled placeholder and does not show the application interface.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111c2e"/><stop offset="1" stop-color="#1b1933"/></linearGradient></defs>
+<rect width="1600" height="1000" rx="28" fill="url(#bg)"/><rect x="44" y="44" width="1512" height="912" rx="24" fill="none" stroke="#40516d" stroke-width="2" stroke-dasharray="10 12"/>
+<g font-family="Segoe UI,Arial,sans-serif"><rect x="96" y="96" width="340" height="48" rx="24" fill="#27384b"/><text x="122" y="128" fill="#8de7df" font-size="20" font-weight="600" letter-spacing="2">SCREENSHOT SLOT 02</text>
+<rect x="686" y="235" width="228" height="360" rx="34" fill="none" stroke="#8496b5" stroke-width="5"/><path d="M762 260H838M768 569H832" stroke="#8496b5" stroke-width="7" stroke-linecap="round"/>
+<text x="800" y="696" text-anchor="middle" fill="#f2f5fb" font-size="48" font-weight="600">Android companion</text><text x="800" y="751" text-anchor="middle" fill="#adbad1" font-size="27">Follow output and continue the same conversation</text><text x="800" y="864" text-anchor="middle" fill="#86a1b9" font-size="23">ACTUAL APPLICATION CAPTURE TO BE ADDED</text></g></svg>
+

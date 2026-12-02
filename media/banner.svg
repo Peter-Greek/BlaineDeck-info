@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+<title id="title">BlaineDeck</title><desc id="desc">Conceptual product banner connecting a Windows host to an Android companion. This is an illustration, not an application screenshot.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101a2b"/><stop offset="1" stop-color="#171632"/></linearGradient><linearGradient id="accent"><stop stop-color="#59e1dc"/><stop offset="1" stop-color="#a997ff"/></linearGradient></defs>
+<rect width="1280" height="360" rx="24" fill="url(#bg)"/><path d="M0 339H1280" stroke="url(#accent)" stroke-width="3" opacity=".65"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="64" y="66" fill="#82e7e0" font-size="14" font-weight="600" letter-spacing="2">INDEPENDENT PRODUCT / WINDOWS + ANDROID</text>
+<text x="60" y="148" fill="#f5f7fc" font-size="66" font-weight="700">BlaineDeck</text>
+<text x="64" y="207" fill="#dce4f4" font-size="27">Your development workflow.</text><text x="64" y="245" fill="#dce4f4" font-size="27">From your phone.</text>
+<text x="64" y="302" fill="#9caec8" font-size="16">C# / .NET / WinUI 3 / Kotlin / Compose</text>
+<rect x="766" y="79" width="250" height="166" rx="13" fill="#0c1423" stroke="#526682" stroke-width="2"/>
+<path d="M786 111H996" stroke="#263952"/><circle cx="785" cy="96" r="3" fill="#59e1dc"/><circle cx="798" cy="96" r="3" fill="#667d9d"/>
+<rect x="789" y="133" width="18" height="17" rx="4" fill="#59e1dc" opacity=".9"/><path d="M821 141H959M789 170H941M789 192H971M789 214H902" stroke="#405672" stroke-width="7" stroke-linecap="round"/>
+<path d="M867 247V268M829 270H953" stroke="#526682" stroke-width="5" stroke-linecap="round"/>
+<path d="M1019 166H1082" stroke="url(#accent)" stroke-width="3" stroke-dasharray="5 6"/><circle cx="1050" cy="166" r="5" fill="#85d4e8"/>
+<rect x="1086" y="101" width="104" height="180" rx="18" fill="#0c1423" stroke="#9f94dc" stroke-width="2"/>
+<rect x="1114" y="111" width="49" height="5" rx="3" fill="#354460"/><rect x="1101" y="139" width="72" height="40" rx="7" fill="#273b50"/>
+<path d="M1112 150H1160M1112 162H1148M1105 199H1167M1105 214H1156M1105 229H1141" stroke="#677e9c" stroke-width="5" stroke-linecap="round"/>
+<text x="811" y="305" fill="#9caec8" font-size="13" letter-spacing="1">WINDOWS HOST</text><text x="1081" y="305" fill="#9caec8" font-size="13" letter-spacing="1">ANDROID</text></g></svg>
+

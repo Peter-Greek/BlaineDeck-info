@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="540" viewBox="0 0 1280 540" role="img" aria-labelledby="title desc">
+<title id="title">BlaineDeck demo video placeholder</title><desc id="desc">A recorded demonstration will be added here. Planned walkthrough: start a task on Windows, continue on Android, reconnect, and use the control deck.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101c2d"/><stop offset="1" stop-color="#211a39"/></linearGradient></defs>
+<rect width="1280" height="540" rx="22" fill="url(#bg)"/><rect x="24" y="24" width="1232" height="492" rx="16" fill="none" stroke="#3d4c68" stroke-dasharray="8 9"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="67" y="87" fill="#87e4dc" font-size="16" font-weight="600" letter-spacing="3">BLAINEDECK / DEMO VIDEO</text>
+<circle cx="206" cy="266" r="76" fill="#28304b" stroke="#9ba3ec" stroke-width="2"/><path d="M190 232L240 266L190 300Z" fill="#d8e4ff"/>
+<text x="340" y="237" fill="#f2f5fc" font-size="46" font-weight="600">One workflow. Two devices.</text><text x="340" y="289" fill="#b8c5da" font-size="26">Start on Windows. Continue on Android.</text>
+<text x="340" y="340" fill="#8ce0d9" font-size="22">RECORDING TO BE ADDED</text><text x="67" y="465" fill="#9eafc8" font-size="19">Planned walkthrough: agent chat / streamed output / reconnect / control deck</text></g></svg>
+
